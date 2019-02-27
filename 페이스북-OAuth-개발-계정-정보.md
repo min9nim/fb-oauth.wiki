@@ -1,0 +1,17 @@
+app id
+- 595064647565644
+
+app secret code
+- 54ea5eae609f169faec50003b60422ed
+
+sdk version
+- v3.2
+
+app access token
+- 595064647565644|DCGUXH0bdPiTcwcwfgvm3s2QMQ0
+
+앱 액세스토큰 발급 URL
+- https://graph.facebook.com/oauth/access_token?client_id=595064647565644&client_secret=54ea5eae609f169faec50003b60422ed&grant_type=client_credentials
+
+사용자 access-token 검증
+- https://graph.facebook.com/debug_token?input_token=EAAIdNUjvwUwBAA2uHZC8UCbBgdgyrkNDUszCTnysh7lcrqvA3RF1xEnxEgSCZBZCVRrQhXHaNgpuftZBtwYtoqWzYmapqyduKuo3ahH7JLXIi53JZCZANJwhdOjVDp5u76Lptt8TFhtrNzNLogbRhbplspzZAdlZBQqsZBGIcyvupvgZAzZCx9K1nUcL2qRnNrOcZAQhvHK6t9xmlAZDZD&access_token=595064647565644|DCGUXH0bdPiTcwcwfgvm3s2QMQ0
